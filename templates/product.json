@@ -53,6 +53,14 @@
           "type": "description",
           "settings": {}
         },
+        "workstitch_garment_decoration_decorator_3d3VYM": {
+          "type": "shopify://apps/workstitch-garment-decoration/blocks/decorator/01a14ac1-6c29-7a02-a99f-714dbb36571c",
+          "settings": {
+            "button_label": "Customise",
+            "button_classes": "btn btn--primary",
+            "help_url": ""
+          }
+        },
         "share": {
           "type": "share",
           "disabled": true,
@@ -70,6 +78,7 @@
         "price",
         "buy_buttons",
         "description",
+        "workstitch_garment_decoration_decorator_3d3VYM",
         "share"
       ],
       "settings": {
