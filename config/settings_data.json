@@ -176,6 +176,11 @@
         "type": "shopify://apps/pb-size-chart-size-guide/blocks/size-guide-embed/01a01070-5fa4-77dc-8732-ab015abbb306",
         "disabled": false,
         "settings": {}
+      },
+      "12231898694479854636": {
+        "type": "shopify://apps/pb-garment-decorator/blocks/cart-bundle/01a1c13f-afab-78ac-8170-65008243ea5c",
+        "disabled": false,
+        "settings": {}
       }
     }
   },
